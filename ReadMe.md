@@ -1,5 +1,6 @@
-# 💫 About Me:
-# Hi, I'm Sakshi Kurane 👋<br>**Data Analyst | Data Science – AI**<br><br>- 🔭 I’m currently working on **Python, SQL and Machine Learning** projects<br>- 👯 I’m looking to collaborate on **data analysis, data visualization and beginner-friendly ML projects**<br>- 🤝 I’m looking for help with **taking ML models from notebooks to deployment**<br>- 🌱 I’m currently learning **Advanced Excel** (logical and lookup functions, and beyond)<br>- 💬 Ask me about **Python, NumPy, Pandas, Scikit-learn and data analytics**<br>- ⚡ Fun fact: **I studied Electronics and Telecommunication Engineering, and now I work with data signals instead!**<br><br>### 🛠️ Tech Stack<br>`Python` `SQL` `NumPy` `Pandas` `Scikit-learn` `Excel`
+💫 About Me:
+Hi, I'm Sakshi Kurane 👋<br>**Data Analyst | Data Science – AI**<br><br>- 🔭 I’m currently working on **Python, SQL and Machine Learning** projects<br>- 👯 I’m looking to collaborate on **data analysis, data visualization and beginner-friendly ML projects**<br>- 🤝 I’m looking for help with **taking ML models from notebooks to deployment**<br>- 🌱 I’m currently learning **Advanced Excel** (logical and lookup functions, and beyond)<br>- 💬 Ask me about **Python, NumPy, Pandas, Scikit-learn and data analytics**<br>- ⚡ Fun fact: **I studied Electronics and Telecommunication Engineering, and now I work with data signals instead!**<br><br>
+🛠️ Tech Stack<br>`Python` `SQL` `NumPy` `Pandas` `Scikit-learn` `Excel`
 
 
 ## 🌐 Socials:
